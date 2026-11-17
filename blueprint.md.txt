@@ -96,7 +96,7 @@ Old unfinished-article URLs remain noindex redirects. Do not edit generated
 blog HTML directly; edit the Markdown or the templates and rebuild.
 
 News & Conversations
-Keep a single featured item without carousel controls. Add future .news-card
+With one featured item, hide carousel controls. Add future .news-card
 articles inside #news-items, giving each its own heading ID and
 aria-labelledby reference. Include the outlet/host, format, date, language,
 title, original source, and credits. assets/js/news-rail.js enables previous/
