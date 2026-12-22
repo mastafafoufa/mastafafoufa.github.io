@@ -729,6 +729,22 @@ section[id], h2[id] { scroll-margin-top: 6rem; }
   color: var(--text);
 }
 .article-body p { margin-bottom: 1.8rem; }
+.article-body figure { margin: 2.5rem 0; }
+.article-body figure img { display: block; width: 100%; height: auto; }
+.article-body figcaption {
+  font-family: inherit;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 0.65rem;
+  font-style: italic;
+}
+.article-body .figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2.5rem 0; }
+.article-body .figure-pair figure { margin: 0; }
+.article-body .figure-pair img { aspect-ratio: 3 / 4; object-fit: cover; }
+@media (max-width: 600px) {
+  .article-body .figure-pair { grid-template-columns: 1fr; }
+}
 .article-body strong { color: var(--heading); }
 .article-body a { overflow-wrap: anywhere; }
 .article-body pre { max-width: 100%; overflow-x: auto; padding: 1.25rem; background: var(--secondary-bg); font-size: 0.85rem; }
