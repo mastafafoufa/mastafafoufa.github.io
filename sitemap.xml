@@ -43,6 +43,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mastafafoufa.com/fr/blog/deux-minutes-par-jour.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mastafafoufa.com/fr/blog/deux-minutes-par-jour.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mastafafoufa.com/fr/blog/passivite-organique-power-users.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mastafafoufa.com/fr/blog/passivite-organique-power-users.html" />
     <changefreq>yearly</changefreq>

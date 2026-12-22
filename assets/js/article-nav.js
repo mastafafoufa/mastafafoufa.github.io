@@ -2,6 +2,10 @@
   // BEGIN GENERATED POSTS
   var fr = [
   {
+    "url": "/fr/blog/deux-minutes-par-jour.html",
+    "title": "Deux minutes par jour"
+  },
+  {
     "url": "/fr/blog/passivite-organique-power-users.html",
     "title": "De la commande \u00e0 la consultation"
   },
