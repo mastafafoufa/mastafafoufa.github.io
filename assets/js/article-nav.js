@@ -29,6 +29,10 @@
 
   var en = [
   {
+    "url": "/en/blog/two-minutes-a-day.html",
+    "title": "Two minutes a day"
+  },
+  {
     "url": "/en/blog/laziness-of-thinking-book.html",
     "title": "The em dash and the end of intention"
   },
