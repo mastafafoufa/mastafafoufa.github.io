@@ -43,6 +43,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mastafafoufa.com/en/blog/two-minutes-a-day.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mastafafoufa.com/en/blog/two-minutes-a-day.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mastafafoufa.com/fr/blog/deux-minutes-par-jour.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://mastafafoufa.com/fr/blog/deux-minutes-par-jour.html" />
     <changefreq>yearly</changefreq>
