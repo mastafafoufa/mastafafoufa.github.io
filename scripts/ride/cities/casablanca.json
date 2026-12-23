@@ -1,0 +1,22 @@
+{
+  "id": "casablanca",
+  "name": "Casablanca",
+  "bbox": [33.580, -7.645, 33.614, -7.600],
+  "origin": [33.5952, -7.6188],
+  "tile": 160,
+  "spawn": {"lat": 33.604967, "lon": -7.630879, "look": "hassan2"},
+  "oldTown": [[33.5968,-7.6205],[33.5959,-7.6190],[33.5966,-7.6172],[33.5985,-7.6155],[33.6003,-7.6150],[33.6022,-7.6172],[33.6034,-7.6200],[33.6040,-7.6240],[33.6032,-7.6262],[33.6010,-7.6252],[33.5990,-7.6235],[33.5975,-7.6222]],
+  "decoTown": [[33.5968,-7.6190],[33.5972,-7.6105],[33.5945,-7.6050],[33.5885,-7.6070],[33.5865,-7.6150],[33.5875,-7.6225],[33.5925,-7.6225],[33.5955,-7.6205]],
+  "landmarks": [
+    {"id":"hassan2","lat":33.60823,"lon":-7.6324,"r":150,"en":"Hassan II Mosque","fr":"Mosquée Hassan II","ar":"مسجد الحسن الثاني"},
+    {"id":"medina","lat":33.596936,"lon":-7.617862,"r":50,"en":"Old Medina gate & Clock Tower","fr":"Ancienne médina et tour de l'Horloge","ar":"المدينة القديمة"},
+    {"id":"unitednations","lat":33.5950,"lon":-7.6187,"r":60,"en":"United Nations Square","fr":"Place des Nations Unies","ar":"ساحة الأمم المتحدة"},
+    {"id":"marche","lat":33.59483,"lon":-7.61201,"r":60,"en":"Marché Central","fr":"Marché Central","ar":"السوق المركزي"},
+    {"id":"casaport","lat":33.5992,"lon":-7.6122,"r":80,"en":"Casa-Port station","fr":"Gare de Casa-Port","ar":"محطة الدار البيضاء الميناء"},
+    {"id":"mohammedv","lat":33.5912,"lon":-7.6196,"r":90,"en":"Mohammed V Square","fr":"Place Mohammed V","ar":"ساحة محمد الخامس"},
+    {"id":"cathedral","lat":33.59119,"lon":-7.6245,"r":70,"en":"Sacré-Cœur","fr":"Église du Sacré-Cœur","ar":"كنيسة القلب المقدس"},
+    {"id":"arabeague","lat":33.58827,"lon":-7.62406,"r":110,"en":"Arab League Park","fr":"Parc de la Ligue Arabe","ar":"حديقة الجامعة العربية"},
+    {"id":"twincenter","lat":33.58657,"lon":-7.63258,"r":80,"en":"Twin Center","fr":"Twin Center","ar":"التوين سنتر"},
+    {"id":"marina","lat":33.6070,"lon":-7.6215,"r":90,"en":"Casablanca Marina","fr":"Marina de Casablanca","ar":"مارينا الدار البيضاء"}
+  ]
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+  <!-- only this site's own files may run or load here. After editing an inline script: python scripts/ride/csp.py -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-XK9lfNy0sYvSj4m6bzVWIzUNLmuxVHzkTmJtVv2edos=' 'sha256-QKgwtxoZ4Zop0Cj1k+rwj224L2gEHz0pjGVlCgNjEDE=' 'sha256-tVlcCybP/DcMQZODEE+8qyNEBYrfMAG5q55U5177Y+4='; style-src 'self'; worker-src 'self'; connect-src 'self'; img-src 'self' blob: data:; media-src 'self' blob: data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Casablanca by bike — Mastafa Foufa</title>
+  <meta name="description" content="Ride a bike through the centre of Casablanca in your browser: the Hassan II Mosque, the old medina, the Art Deco boulevards and the red trams, built from open map data.">
+  <meta name="theme-color" content="#FAFAF8">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://mastafafoufa.com/ride/casablanca/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mastafa Foufa">
+  <meta property="og:url" content="https://mastafafoufa.com/ride/casablanca/">
+  <meta property="og:title" content="Casablanca by bike">
+  <meta property="og:description" content="Ride through the centre of Casablanca in your browser, from the mosque above the Atlantic to the Art Deco boulevards.">
+  <meta property="og:image" content="https://mastafafoufa.com/ride/casablanca/cover.jpg">
+  <meta property="og:image:alt" content="A bike ride through Casablanca">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="../engine/assets/ui/playfair.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../engine/assets/ui/amiri.woff2" as="font" type="font/woff2" crossorigin>
+  <script>      // the data of the first picture, asked for before anything else and handed over by world.js (fetchOnce). Not rel=preload: Safari fetches those twice
+    window.EARLY = {}; for (const [u, priority] of [['../engine/assets/ui/casablanca-plan.json', 'high'], ['packed/core.bin.gz', 'low'], ['packed/ground-near.bin.gz', 'low'], ['packed/surface.webp', 'low'], ['../engine/assets/rider/rider.bin.gz', 'low'], ['../engine/assets/ground/surfaces.webp', 'low']]) {
+      const at = new URL(u, location.href).href; (EARLY[at] = fetch(at, { priority })).catch(() => {}); }
+  </script>
+  <link rel="stylesheet" href="../engine/ride.css">
+  <script type="importmap">{"imports":{"three":"../engine/vendor/three.module.min.js"}}</script>
+  <link rel="modulepreload" href="../engine/vendor/three.module.min.js">
+  <link rel="modulepreload" href="../engine/vendor/three.core.min.js">
+  <link rel="modulepreload" href="../engine/main.js">
+  <link rel="modulepreload" href="../engine/level.js">
+  <link rel="modulepreload" href="../engine/world.js">
+  <link rel="modulepreload" href="../engine/bike.js">
+  <link rel="modulepreload" href="../engine/shaders.js">
+  <link rel="modulepreload" href="../engine/lib.js">
+  <link rel="modulepreload" href="../engine/pixels.js">
+  <link rel="modulepreload" href="../engine/vendor/BufferGeometryUtils.js">
+  <link rel="modulepreload" href="../engine/modules/ui.js">
+  <!-- what the first picture needs: asked for at once, so that no download waits for another one, but behind the title above -->
+  <link rel="modulepreload" href="../engine/modules/sky.js" fetchpriority="low">
+  <link rel="modulepreload" href="../engine/modules/ground.js" fetchpriority="low">
+  <link rel="modulepreload" href="../engine/modules/tram.js" fetchpriority="low">
+  <link rel="modulepreload" href="../engine/modules/buildings.js" fetchpriority="low">
+  <link rel="modulepreload" href="../engine/modules/buildings-shader.js" fetchpriority="low">
+  <link rel="modulepreload" href="../engine/modules/buildings-plan.js" fetchpriority="low">
+  <link rel="modulepreload" href="../engine/modules/buildings-art.js" fetchpriority="low">
+  <link rel="modulepreload" href="../engine/modules/rider.js" fetchpriority="low">
+  <link rel="modulepreload" href="../engine/assets/rider/bicycle.js" fetchpriority="low">
+  <link rel="modulepreload" href="landmarks/index.js" fetchpriority="low">
+</head>
+<body>
+  <canvas id="view" tabindex="0" role="application" aria-label="Casablanca by bike: arrow keys to ride, M for the map, Escape for the menu"></canvas>
+  <div id="ui"></div>
+  <noscript>This ride needs JavaScript and WebGL 2.</noscript>
+  <script type="module">
+    import { boot } from '../engine/main.js';
+    boot({ city: 'casablanca', base: new URL('.', location.href) });
+  </script>
+</body>
+</html>

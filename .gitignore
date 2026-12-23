@@ -2,3 +2,8 @@
 .venv/
 _preview/
 __pycache__/
+scripts/ride/raw/
+scripts/ride/shots/
+.DS_Store
+.env*
+.claude/settings.local.json
