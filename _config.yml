@@ -9,3 +9,4 @@ exclude:
   - blog.ps1
   - requirements.txt
   - blueprint.md.txt
+  - ride/engine/CONTRACT.md
