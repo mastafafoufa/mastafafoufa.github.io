@@ -313,6 +313,69 @@ section[id], h2[id] { scroll-margin-top: 6rem; }
 .book-story-link:hover { color: #ccc; }
 .book-story-link:focus-visible { outline-color: var(--white); }
 
+/* --- Book readers wall (inside .book-panel) --- */
+.book-readers {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+.book-readers-title {
+  font-family: 'Lato', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #bbb;
+  margin: 0 0 1.5rem;
+}
+.reader-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 1.75rem;
+}
+.reader-card figure { margin: 0; }
+.reader-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.reader-card blockquote {
+  margin: 1rem 0 0;
+  font-family: 'Lora', serif;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: rgba(255,255,255,0.88);
+}
+.reader-card blockquote p { margin: 0; }
+.reader-quote-en {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: #bbb;
+  margin: 0.6rem 0 0;
+}
+.reader-credit {
+  font-size: 0.75rem;
+  color: #bbb;
+  margin: 0.75rem 0 0;
+}
+.reader-credit a,
+.reader-cta a { color: var(--white); text-decoration: underline; text-underline-offset: 0.2em; }
+.reader-credit a:hover,
+.reader-cta a:hover { color: #ccc; }
+.reader-credit a:focus-visible,
+.reader-cta a:focus-visible { outline-color: var(--white); }
+.reader-cta {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.82);
+  margin: 2rem 0 0;
+}
+
 /* --- Deck / Bento Cards --- */
 .deck-grid {
   display: grid;
